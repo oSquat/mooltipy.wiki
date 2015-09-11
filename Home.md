@@ -26,9 +26,12 @@ TODO:
 * Support stdin & stdout
 
 ### Favorites
-Owner: [Mr.E] [mremallin](https://github.com/mremallin)
+Owner: Mike [M] [mremallin](https://github.com/mremallin)
 
-Just committed, but it looks like get|set|del|list are implemented and working. This will be tested and possibly included in the next release.
+Just committed, but it looks like get|set|del are implemented and working. This will be tested and possibly included in the next release.
+
+TODO:
+* List all favorites
 
 ### Options
 Owner: NONE
