@@ -38,7 +38,7 @@ Owner: NONE
 
 The list|set and probably even get interface would work well for the few options that can be toggled in the Mooltipass firmware. 
 
-### Synch
+### Sync
 Owner: NONE
 
 Could we get and set encrypted credential sets for backup & synchronization between Mooltipasses?
