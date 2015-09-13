@@ -7,10 +7,10 @@ Most utilities follow a similar interface: get, set, del, list and the statuses 
 ### Login Contexts
 Owner: Vic S. [VS] [oSquat](https://github.com/oSquat)
 
-* get - Password get to be implemented in the next upcoming release
+* get - Fully implemented
 * set - Fully implemented
 * del - TODO: You could do damage if you get this one wrong (will work on this next VS 2015-09-10)
-* list - Listing all data contexts to be implemented in the next upcoming release
+* list - Fully implemented
 
 ### Data Contexts
 Owner: Vic S. [VS] [oSquat](https://github.com/oSquat)
@@ -28,7 +28,7 @@ TODO:
 ### Favorites
 Owner: Mike [M] [mremallin](https://github.com/mremallin)
 
-Just committed, but it looks like get|set|del are implemented and working. This will be tested and possibly included in the next release.
+Get/set/del are implemented with a menu-based option system.
 
 TODO:
 * List all favorites
