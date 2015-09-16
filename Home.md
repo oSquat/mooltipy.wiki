@@ -15,14 +15,12 @@ Owner: Vic S. [VS] [oSquat](https://github.com/oSquat)
 ### Data Contexts
 Owner: Vic S. [VS] [oSquat](https://github.com/oSquat)
 
-* get - Implemented as "export"
-* set - Implemented as "import" 
+* get - Fully implemented
+* set - Fully implemented 
 * del - TODO: You could do damage if you get this one wrong (will work on this next VS 2015-09-10)
 * list - TODO
 
 TODO: 
-* Swap optparse for argparse 
-* Use uniform interface: get|set instead of import|export
 * Support stdin & stdout
 
 ### Favorites
@@ -42,3 +40,7 @@ The list|set and probably even get interface would work well for the few options
 Owner: NONE
 
 Could we get and set encrypted credential sets for backup & synchronization between Mooltipasses?
+
+### General stuff
+Future imports or something? So far everything has been working smoothly in testing between Python 2.7 / 3.X and while it's recommended against writing 2/3 cross-compatible code I haven't seen any issues in this small project.
+https://docs.python.org/3/howto/pyporting.html
