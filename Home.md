@@ -26,10 +26,7 @@ TODO:
 ### Favorites
 Owner: Mike [M] [mremallin](https://github.com/mremallin)
 
-Get/set/del are implemented with a menu-based option system.
-
-TODO:
-* List all favorites
+Get/set/del/list are implemented with a menu-based option system. Input is welcome on how to make it a more command based UI like the other commands for consistency.
 
 ### Options
 Owner: NONE
