@@ -28,10 +28,10 @@ Owner: Mike [M] [mremallin](https://github.com/mremallin)
 
 Get/set/del/list are implemented with a menu-based option system. Input is welcome on how to make it a more command based UI like the other commands for consistency.
 
-### Options
+### Parameters
 Owner: Mike [M] [mremallin](https://github.com/mremallin)
 
-Get/Set/list (pending pull request) implemented for the commands below:
+Get/Set/list implemented for the commands below:
 * SCREEN_SAVER_SPEED_PARAM
 * USER_PARAM_INIT_KEY_PARAM
 * KEYBOARD_LAYOUT_PARAM
@@ -49,9 +49,6 @@ Get/Set/list (pending pull request) implemented for the commands below:
 * FLASH_SCREEN_PARAM
 * USER_REQ_CANCEL_PARAM
 * TUTORIAL_BOOL_PARAM
-
-Outstanding commands:
-* TOUCH_WHEEL_OS_PARAM_OLD - Not used
 
 ### Sync
 Owner: NONE
