@@ -9,7 +9,7 @@ Owner: Vic S. [VS] [oSquat](https://github.com/oSquat)
 
 * get - Fully implemented
 * set - Fully implemented
-* del - TODO: You could do damage if you get this one wrong (will work on this next VS 2015-09-10)
+* del - Fully implemented
 * list - Fully implemented
 
 ### Data Contexts
@@ -17,11 +17,8 @@ Owner: Vic S. [VS] [oSquat](https://github.com/oSquat)
 
 * get - Fully implemented
 * set - Fully implemented 
-* del - TODO: You could do damage if you get this one wrong (will work on this next VS 2015-09-10)
-* list - TODO
-
-TODO: 
-* Support stdin & stdout
+* del - Fully implemented
+* list - Fully implemented
 
 ### Favorites
 Owner: Mike [M] [mremallin](https://github.com/mremallin)
